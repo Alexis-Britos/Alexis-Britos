@@ -28,7 +28,6 @@ Estoy abierto a oportunidades laborales y a colaborar en proyectos de desarrollo
 ## Proyectos destacados
 
 - **Red social Full Stack** — React, TypeScript, Node.js, Express, MongoDB y Redis.
-- **Planificador de procesos** — Simulador de algoritmos FCFS y Round Robin en C#.
 - **El Eternauta** — Videojuego desarrollado con Wollok Game.
 
 ## Contacto
